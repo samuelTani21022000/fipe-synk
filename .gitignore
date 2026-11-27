@@ -1,0 +1,16 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Build e artefatos TypeScript
+dist/
+*.tsbuildinfo
+
+# Logs e arquivos temporários
+*.log
+npm-debug.log*
+.DS_Store
